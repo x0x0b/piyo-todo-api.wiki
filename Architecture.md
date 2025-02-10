@@ -1,6 +1,6 @@
 # 構成図
 
-OpenTofu (Terraformのフォーク)を用いて構成管理を実施。（UIは未実装）
+OpenTofu (Terraformのフォーク)を用いて構成管理を実施。
 
 ![piyo-todo-architecture drawio](https://github.com/user-attachments/assets/59cb7fbb-5e90-4e86-bac7-9a62ed0cfb02)
 
